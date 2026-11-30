@@ -17,7 +17,7 @@ The WOC spends money across several marketing channels but cannot say what it tr
 | 01_lab2_tableau_channel_dashboard | Lab 2 (Milestone 2) | Tableau dashboard | CAC, spend, revenue, and conversions by channel | 7 |
 | 02_lab3_thunkable_mobile_app | Lab 3 (Milestone 3) | Thunkable app | One tap Channel Summary with CAC per channel | 9 |
 | 06_lab5_platform_evaluation | Lab 5 (Milestone 5) | Platform evaluation | Spreadsheets vs. Tableau vs. Thunkable on cost, fit, scalability, and risk | 10 |
-| lab7_process_maps.pdf | Lab 7 (Milestone 7) | Process maps | Current state (why CAC is never calculated) and the before and after process | 11, 12 |
+| 03_lab7_process_maps | Lab 7 (Milestone 7) | Process maps | Current state (why CAC is never calculated) and the before and after process | 11, 12 |
 | 03_Lab 7_chatgpt_webpage.pdf | Lab 7 (Milestone 7) | ChatGPT webpage and reflection | As is, improved, and innovative webpage drafts built with ChatGPT | 11, 12 |
 | 04_lab8_social_media_ai_assistant | Lab 8 (Milestone 8) | AI social media assistant | AI drafted posts with human approval, same method for WOC Instagram | 14 |
 | 07_lab9_risk_register | Lab 9 (Milestone 9) | Risk register | Risks with likelihood, impact, and controls | 16 |
